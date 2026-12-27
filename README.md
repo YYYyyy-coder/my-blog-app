@@ -2,7 +2,7 @@
 
 > React 课程设计作品 · 学号：202531116020260 · 姓名：袁铭杰  
 > 在线演示地址：`https://react-blog-demo.pages.dev/`  
-> 源码仓库地址：`https://github.com/your-name/my-blog-app`（上传后请替换）
+> 源码仓库地址：`https://github.com/YYYyyy-coder/my-blog-app`
 
 ## 一、项目简介
 
@@ -475,11 +475,10 @@ server {
 
 需要在 `package.json` 中增加 `"homepage": "https://<用户名>.github.io/<仓库名>"`，然后重新构建，并把 `build/` 发布到 GitHub Pages。由于使用 `BrowserRouter`，还需要为 `BrowserRouter` 设置 `basename={process.env.PUBLIC_URL}`，或改用 `HashRouter` 并处理 404 重定向。
 
-### 部署后请替换
+### 已部署信息
 
-- README 顶部的源码仓库地址
-- 课程设计报告中的源码地址
-- 在线演示地址已经填写为 `https://react-blog-demo.pages.dev/`，无需再替换
+- 在线演示地址：`https://react-blog-demo.pages.dev/`
+- 源码仓库地址：`https://github.com/YYYyyy-coder/my-blog-app`
 
 ## 十二、自动化验证与截图
 

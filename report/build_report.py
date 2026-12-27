@@ -976,7 +976,7 @@ bullet('确认已执行 npm run build，且 build/index.html 存在。')
 bullet('确认服务器配置了 SPA 回退，直接访问 /archive、/about、/posts/xxx 不会 404。')
 bullet('确认页面中引用的 /avatars/*.svg 等静态资源可以正常访问。')
 bullet('确认浏览器可以访问 .env 中的 MockAPI.io 地址，并已执行 node scripts/seed-mockapi.mjs 导入预置数据。')
-bullet('确认在线博客地址可访问，并将 README 与报告中的源码仓库地址替换为实际地址。')
+bullet('确认在线博客地址与 GitHub 源码仓库地址均可访问。')
 bullet('在不同浏览器与手机尺寸下检查主题切换、登录与文章发布流程。')
 h2('4.6  演示账号')
 body('系统预置账号如表 4-2 所示，登录页也提供了账号提示。')
@@ -1349,10 +1349,11 @@ body('预置数据规模为 4 个用户、12 篇文章、6 个分类、33 个唯
 # 8 源码地址与博客网址
 h1('8  源码地址与博客网址')
 h2('8.1  源码仓库地址')
-body('请将源码上传到 Gitee 或 GitHub 公开仓库（**不包含 node_modules 与 build 目录**），并将下方占位地址替换为实际地址：')
+body('项目源码已上传到 GitHub 公开仓库（不包含 node_modules 与 build 目录），可直接克隆：')
 add_code('''
-Gitee：https://gitee.com/your-name/my-blog-app
-GitHub：https://github.com/your-name/my-blog-app
+git clone https://github.com/YYYyyy-coder/my-blog-app.git
+
+仓库地址：https://github.com/YYYyyy-coder/my-blog-app
 ''')
 h2('8.2  在线博客网址')
 body('项目已部署到 Cloudflare Pages，可直接访问：')
