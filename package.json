@@ -1,0 +1,39 @@
+{
+  "name": "my-blog-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "墨记博客 —— 基于 React 19 + Ant Design 6 的博客系统课程设计（Mock 数据版，Create React App）",
+  "scripts": {
+    "start": "react-scripts start",
+    "dev": "react-scripts start",
+    "build": "react-scripts build",
+    "preview": "serve -s build -l 4173",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.3.4",
+    "antd": "^6.7.5",
+    "dayjs": "^1.11.23",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "react-scripts": "5.0.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
